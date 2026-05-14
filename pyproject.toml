@@ -1,0 +1,9 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+
+[tool.mutmut]
+paths_to_mutate = "mp4_transcriber/"
+tests_dir = "tests/"
+runner = "pytest"
+max_stack_depth = 100

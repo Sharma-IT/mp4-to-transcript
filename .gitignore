@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Tests & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Mutation Testing
+.mutmut-cache
+mutants/
+
+# Project Specific
+transcripts/
+_transcription_failures.log
+combined_transcript.txt
+
+# OS
+.DS_Store
